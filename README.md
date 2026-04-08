@@ -20,3 +20,4 @@
 - C#
 - WinForms
 - Visual Studio 2022
+<img width="933" height="745" alt="image" src="https://github.com/user-attachments/assets/d019e37c-2903-407e-bd95-6ccf1bd57788" />
